@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: c8f987d12a83cae4496552577b94a233
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bloomShader: {fileID: 4800000, guid: a84be5c000320cf4386d66e93a7d66cc, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

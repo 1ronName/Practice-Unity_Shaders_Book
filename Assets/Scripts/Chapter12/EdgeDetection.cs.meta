@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: bc9d56b1dd9f18f43858b96cc42f6676
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - edgeDetectShader: {fileID: 4800000, guid: 70bf74f7b2fcb5540ac5f36631d42a6b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

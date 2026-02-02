@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 2aa5f06fc84c781459a1f1a91e03d618
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gaussianBlurShader: {fileID: 4800000, guid: 973a73173014f3a4ebe92257ec8cc202, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
